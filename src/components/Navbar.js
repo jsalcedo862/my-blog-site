@@ -65,8 +65,9 @@ export default function Navbar() {
             <Image
               src="/images/Crop3kLogoWhite.jpg"
               alt="3K Records Logo"
-              width={60}
-              height={60}
+              width={0}
+              height={0}
+              sizes="100vw"
               style={{ height: "60px", width: "auto", borderRadius: "4px" }}
             />
           </Link>
@@ -211,8 +212,9 @@ export default function Navbar() {
             <Image
               src="/images/Crop3kLogoWhite.jpg"
               alt="3K Records Logo"
-              width={50}
-              height={50}
+              width={0}
+              height={0}
+              sizes="100vw"
               style={{ height: "50px", width: "auto", borderRadius: "4px" }}
             />
           </Link>
