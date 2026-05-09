@@ -44,10 +44,10 @@ export default function Footer() {
         boxShadow: "0 -2px 4px rgba(0,0,0,0.1)",
       }}
     >
-      <div className="max-w-6xl mx-auto px-4">
+      <div style={{ paddingLeft: "16px", paddingRight: "16px" }}>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-8">
           {/* Brand */}
-          <div style={{ paddingLeft: "2.5rem" }}>
+          <div>
             <h3
               className="text-2xl font-bold mb-2"
               style={{ color: "#1a1a2e" }}
@@ -60,7 +60,7 @@ export default function Footer() {
           </div>
 
           {/* Contact Us */}
-          <div>
+          <div className="footer-contact">
             <h4 className="font-semibold mb-4" style={{ color: "#1a1a2e" }}>
               Contact Us
             </h4>
@@ -101,7 +101,7 @@ export default function Footer() {
           </div>
 
           {/* Connect */}
-          <div>
+          <div className="footer-connect">
             <h4 className="font-semibold mb-4" style={{ color: "#1a1a2e" }}>
               Connect
             </h4>
