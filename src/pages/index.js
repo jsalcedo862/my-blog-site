@@ -46,7 +46,7 @@ export default function Home() {
               marginBottom: "16px",
             }}
           >
-            <h2 className="text-3xl font-bold" style={{ color: "#1a1a2e" }}>
+            <h2 className="text-xl sm:text-3xl font-bold" style={{ color: "#1a1a2e" }}>
               Recently Added
             </h2>
             <Link
@@ -63,7 +63,8 @@ export default function Home() {
               onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.8")}
               onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
             >
-              View All
+              <span className="sm:hidden">All</span>
+              <span className="hidden sm:inline">View All</span>
             </Link>
           </div>
 
